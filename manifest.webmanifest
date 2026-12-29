@@ -1,0 +1,25 @@
+{
+  "id": "/satr/",
+  "name": "سطر — تعلم الإنجليزية والإسبانية",
+  "short_name": "سطر",
+  "description": "قصص وتمارين ومفردات لتعلم الإنجليزية والإسبانية مع متابعة التقدم.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/satr/?source=app",
+  "scope": "/satr/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "any",
+  "background_color": "#f7f9f7",
+  "theme_color": "#215d49",
+  "categories": ["education", "productivity"],
+  "icons": [
+    {"src": "/satr/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/satr/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "/satr/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ],
+  "shortcuts": [
+    {"name": "المسارات", "short_name": "المسارات", "url": "/satr/?view=library", "icons": [{"src": "/satr/icons/icon-192.png", "sizes": "192x192"}]},
+    {"name": "مراجعة المفردات", "short_name": "المراجعة", "url": "/satr/?view=review", "icons": [{"src": "/satr/icons/icon-192.png", "sizes": "192x192"}]}
+  ]
+}

@@ -1,0 +1,27 @@
+const placementQuestions={
+en:[
+{level:'A1',kind:'reading',q:'Choose the correct sentence.',options:['I am a student.','I student am.','Student I a am.'],answer:0},
+{level:'A1',kind:'listening',audio:'Where is the station?',q:'What place is mentioned?',options:['A station','A hospital','A school'],answer:0},
+{level:'A2',kind:'vocabulary',q:'She ___ coffee every morning.',options:['drinks','drink','drinking'],answer:0},
+{level:'A2',kind:'reading',q:'“The shop closes at six.” What happens at six?',options:['It opens.','It closes.','It moves.'],answer:1},
+{level:'B1',kind:'listening',audio:'Although it was raining, we continued our journey.',q:'What did they do?',options:['They stopped.','They continued.','They returned home.'],answer:1},
+{level:'B1',kind:'vocabulary',q:'Choose the closest meaning of “reliable”.',options:['Can be trusted','Very expensive','Hard to find'],answer:0},
+{level:'B2',kind:'reading',q:'The proposal was rejected, not because it lacked merit, but because its cost had been underestimated.',options:['The idea had no value.','The cost estimate was too low.','The proposal was accepted.'],answer:1},
+{level:'B2',kind:'vocabulary',q:'If I ___ earlier, I would have caught the train.',options:['left','had left','would leave'],answer:1},
+{level:'C1',kind:'reading',q:'Her response was deliberately ambiguous, leaving both interpretations open.',options:['She answered with complete clarity.','She allowed more than one interpretation.','She refused to answer.'],answer:1},
+{level:'C1',kind:'vocabulary',q:'Choose the best synonym for “substantiate”.',options:['Ignore','Support with evidence','Simplify'],answer:1},
+{level:'C2',kind:'reading',q:'The concession, ostensibly generous, merely reframed an obligation as a favour.',options:['A duty was presented as kindness.','The obligation disappeared.','The favour was rejected.'],answer:0},
+{level:'C2',kind:'vocabulary',q:'“Equivocal” most nearly means:',options:['Unambiguous','Open to more than one interpretation','Scientifically proven'],answer:1}],
+es:[
+{level:'A1',kind:'reading',q:'Elige la frase correcta.',options:['Soy estudiante.','Estudiante yo soy un.','Soy una estudiar.'],answer:0},
+{level:'A1',kind:'listening',audio:'¿Dónde está la estación?',q:'¿Qué lugar se menciona?',options:['Una estación','Un hospital','Una escuela'],answer:0},
+{level:'A2',kind:'vocabulary',q:'Ella ___ café cada mañana.',options:['bebe','beber','bebiendo'],answer:0},
+{level:'A2',kind:'reading',q:'“La tienda cierra a las seis.” ¿Qué ocurre a las seis?',options:['Abre.','Cierra.','Se muda.'],answer:1},
+{level:'B1',kind:'listening',audio:'Aunque llovía, continuamos nuestro viaje.',q:'¿Qué hicieron?',options:['Se detuvieron.','Continuaron.','Volvieron a casa.'],answer:1},
+{level:'B1',kind:'vocabulary',q:'Elige el significado más cercano de “fiable”.',options:['En el que se puede confiar','Muy caro','Difícil de encontrar'],answer:0},
+{level:'B2',kind:'reading',q:'La propuesta fue rechazada, no por falta de mérito, sino porque se había subestimado su coste.',options:['La idea no tenía valor.','La estimación del coste era demasiado baja.','La propuesta fue aceptada.'],answer:1},
+{level:'B2',kind:'vocabulary',q:'Si hubiera salido antes, ___ el tren.',options:['habría tomado','tomaba','tomaré'],answer:0},
+{level:'C1',kind:'reading',q:'Su respuesta fue deliberadamente ambigua y dejó abiertas ambas interpretaciones.',options:['Respondió con total claridad.','Permitió más de una interpretación.','Se negó a responder.'],answer:1},
+{level:'C1',kind:'vocabulary',q:'Elige el significado de “fundamentar”.',options:['Ignorar','Apoyar con pruebas','Simplificar'],answer:1},
+{level:'C2',kind:'reading',q:'La concesión, aparentemente generosa, no hizo sino reformular una obligación como si fuera un favor.',options:['Un deber se presentó como bondad.','La obligación desapareció.','El favor fue rechazado.'],answer:0},
+{level:'C2',kind:'vocabulary',q:'“Equívoco” significa:',options:['Sin ninguna ambigüedad','Que admite más de una interpretación','Demostrado científicamente'],answer:1}]};
